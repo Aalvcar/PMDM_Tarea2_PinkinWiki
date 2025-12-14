@@ -1,0 +1,20 @@
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/listFragment">
+
+    <fragment
+        android:id="@+id/listFragment"
+        android:name="dam.pmdm.pinkinwiki.ListFragment"
+        android:label="Pikmin"
+        tools:layout="@layout/fragment_list" />
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="dam.pmdm.pinkinwiki.DetailsFragment"
+        android:label="Detalle Pikmin"
+        tools:layout="@layout/fragment_details" />
+
+</navigation>

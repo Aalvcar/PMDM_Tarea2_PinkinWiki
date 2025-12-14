@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Ítem Información -->
+    <item
+        android:id="@+id/action_about"
+        android:icon="@drawable/more_vert_24px"
+        android:title="@string/acerca_de"
+        app:showAsAction="never" />
+
+    <!-- Ítem Configuración -->
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@drawable/more_vert_24px"
+        android:title="@string/ajustes"
+        app:showAsAction="never" />
+
+</menu>

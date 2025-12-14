@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">PinkinWiki</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="texto_de_detalles">texto de detalles</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="acerca_de">Acerca de...</string>
 </resources>

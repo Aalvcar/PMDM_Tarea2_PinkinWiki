@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="fondo">#8DD08E</color>
+    <color name="toolbar">#B571ED</color>
+    <color name="roose">#F2E1F8</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+
+
 </resources>
