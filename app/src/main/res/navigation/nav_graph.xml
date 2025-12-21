@@ -1,3 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Archivo de navegación de la app, define los fragmentos y sus relaciones -->
 <navigation
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -5,16 +8,25 @@
     android:id="@+id/nav_graph"
     app:startDestination="@id/listFragment">
 
+    <!-- Fragmento principal que muestra la lista de Pikmin -->
     <fragment
         android:id="@+id/listFragment"
         android:name="dam.pmdm.pinkinwiki.ListFragment"
-        android:label="Pikmin"
-        tools:layout="@layout/fragment_list" />
+        tools:layout="@layout/fragment_list"
+        android:label="@string/toolbar_text"/>
 
+    <!-- Fragmento de detalle de un Pikmin seleccionado -->
     <fragment
         android:id="@+id/detailsFragment"
         android:name="dam.pmdm.pinkinwiki.DetailsFragment"
-        android:label="Detalle Pikmin"
-        tools:layout="@layout/fragment_details" />
+        tools:layout="@layout/fragment_details"
+        android:label="@string/toolbar_text_details"/>
+
+    <!-- Fragmento de ajustes de la aplicación -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="dam.pmdm.pinkinwiki.SettingsFragment"
+        tools:layout="@layout/fragment_settings"
+        android:label="@string/toolbar_text_settings"/>
 
 </navigation>

@@ -1,8 +1,32 @@
 <resources>
     <string name="app_name">PinkinWiki</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="texto_de_detalles">texto de detalles</string>
+
+    <!-- Toolbar -->
+    <string name="toolbar_text">Listado de Pikmin</string>
+    <string name="toolbar_text_details">Detalles del Pikmin</string>
+    <string name="toolbar_text_settings">Ajustes</string>
+
+    <!-- Menu opciones -->
     <string name="ajustes">Ajustes</string>
     <string name="acerca_de">Acerca de...</string>
+
+    <!-- Mensaje de about -->
+    <string name="mensaje_about">Aplicación desarrollada por Antonio Álvarez. Versión 1.0.</string>
+
+    <!-- Mensaje de Alert -->
+    <string name="mensaje_alert">Se ha seleccionado el</string>
+
+    <!-- Mensaje de Bienvenida -->
+    <string name="mensaje_snackBar">“¡Bienvenidos al mundo Pikmin!”</string>
+
+    <!-- Texto titulos opciones -->
+    <string name="tema">Tema</string>
+    <string name="idioma">Idioma</string>
+
+    <!-- Texto opciones elegibles -->
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_english">Inglés</string>
+
 </resources>

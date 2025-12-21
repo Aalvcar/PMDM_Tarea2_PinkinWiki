@@ -1,39 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!-- Layout de detalle de un Pikmin, mostrando imagen, título, descripción y hábitat -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     style="@style/Layout_Pikmin_Detail"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <!-- Imagen del Pikmin, centrada -->
     <ImageView
         android:id="@+id/image"
         style="@style/Image_Pikmin_Detail"
         android:layout_width="300dp"
         android:layout_height="300dp"
         android:layout_gravity="center"
-        android:src="@drawable/redpikmin" />
+        />
 
+    <!-- Título del Pikmin -->
     <TextView
         android:id="@+id/titulo"
         style="@style/Text_Pikmin_DetailTitle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="10dp"
-        android:text="@string/texto_de_detalles" />
+        />
 
+    <!-- Descripción del Pikmin -->
     <TextView
         android:id="@+id/descripcion"
         style="@style/Text_Pikmin_DetailBody"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="10dp"
-        android:text="descripcion" />
+        />
 
+    <!-- Hábitat del Pikmin -->
     <TextView
         android:id="@+id/habitat"
         style="@style/Text_Pikmin_DetailBody"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="10dp"
-        android:text="descripcion" />
+        />
 
 </LinearLayout>

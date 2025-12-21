@@ -1,3 +1,17 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base theme for the app -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base de la app -->
+    <style name="Theme.PinkinWiki" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/fondo</item>
+
+        <item name="colorPrimary">@color/toolbar_light</item>
+        <item name="colorOnPrimary">@color/toolbar_text_light</item>
+        <item name="android:statusBarColor">@color/toolbar_light</item>
+        <item name="android:windowSplashScreenBackground">@color/fondo</item>
+        <!-- ICONO DE LA SPLASH (distinto al de la app) -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/logo2</item>
+        <!-- CardView colors -->
+        <item name="cardBackgroundColor">@color/card_background_light</item>
+        <item name="cardTextColor">@color/card_text_light</item>
+    </style>
 </resources>

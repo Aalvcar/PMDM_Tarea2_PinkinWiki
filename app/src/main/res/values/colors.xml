@@ -1,11 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- Colores sólidos base -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="fondo">#8DD08E</color>
-    <color name="toolbar">#B571ED</color>
-    <color name="roose">#F2E1F8</color>
+
+    <!-- Colores fijos -->
     <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="fondo">#8DD08E</color>
 
+    <!-- //////////// Colores Toolbar \\\\\\\\\\\\\-->
+    <!-- CLARO -->
+    <color name="toolbar_light">#B571ED</color>   <!-- morado/rosa -->
+    <color name="toolbar_text_light">#FFD600</color> <!-- amarillo -->
 
+    <!-- OSCURO -->
+    <color name="toolbar_dark">#181F49</color>   <!-- añil -->
+    <color name="toolbar_text_dark">#FFFFFF</color> <!-- blanco -->
+
+    <!-- //////////// Colores Cardview \\\\\\\\\\\\\-->
+    <!-- CLARO -->
+    <color name="card_background_light">#D0BBD7</color> <!-- rosa pastel -->
+    <color name="card_text_light">#000000</color> <!-- negro -->
+    <!-- OSCURO -->
+    <color name="card_background_dark">#424242</color> <!-- gris oscuro -->
+    <color name="card_text_dark">#FFFFFF</color> <!-- blanco -->
 </resources>

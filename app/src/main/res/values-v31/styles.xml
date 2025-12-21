@@ -1,11 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="Base_Theme_PinkinWiki" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/toolbar</item>
-        <item name="colorPrimaryVariant">@color/toolbar</item>
-        <item name="colorOnPrimary">@color/white</item>
-        <item name="android:windowBackground">@color/fondo</item>
-        <item name="android:windowSplashScreenBackground">@color/fondo</item>
-    </style>
+
 </resources>

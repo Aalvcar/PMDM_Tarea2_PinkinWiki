@@ -1,33 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.cardview.widget.CardView
-    xmlns:android="http://schemas.android.com/apk/res/android"
+
+<!-- CardView que representa un Pikmin en la lista -->
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     style="@style/Card_Pikmin"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="10dp"
-    android:padding="10dp">
+    android:layout_margin="10dp">
 
+    <!-- Contenedor vertical para imagen y nombre -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
         android:gravity="center_horizontal"
-        >
+        android:orientation="vertical">
 
+        <!-- Imagen del Pikmin -->
         <ImageView
             android:id="@+id/characterImage"
             style="@style/Image_Pikmin"
             android:layout_width="120dp"
-            android:layout_height="120dp"
-            android:src="@drawable/redpikmin" />
+            android:layout_height="100dp"
+            />
 
+        <!-- Nombre del Pikmin -->
         <TextView
             android:id="@+id/character_name"
             style="@style/Text_Pikmin_Title"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Pikmin1" />
+            />
 
     </LinearLayout>
 

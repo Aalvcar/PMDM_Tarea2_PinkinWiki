@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!-- Layout principal de la lista de Pikmin, con un RecyclerView que ocupa toda la pantalla -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/fondo"
     >
 
-
+    <!-- RecyclerView que muestra los Pikmin en forma de lista o grid -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/pikmin_recyclerview"
         android:layout_width="match_parent"
